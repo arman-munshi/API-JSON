@@ -1,0 +1,11 @@
+### learning
+- how internet work
+- http, https
+- DNS
+- ip, ipv4, ipv6
+- API
+- JSON
+- fetch
+- Conditional Rendering
+- Network Debugger
+- Async Await
